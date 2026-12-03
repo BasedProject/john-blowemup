@@ -1,0 +1,2094 @@
+±²³SolveSpaceREVa
+
+
+Group.h.v=00000001
+Group.type=5000
+Group.name=#references
+Group.color=ff000000
+Group.skipFirst=0
+Group.predef.swapUV=0
+Group.predef.negateU=0
+Group.predef.negateV=0
+Group.visible=1
+Group.suppress=0
+Group.relaxConstraints=0
+Group.allowRedundant=0
+Group.allDimsReference=0
+Group.remap={
+}
+AddGroup
+
+Group.h.v=00000002
+Group.type=5001
+Group.order=1
+Group.name=sketch-in-plane
+Group.activeWorkplane.v=80020000
+Group.color=ff000000
+Group.subtype=6000
+Group.skipFirst=0
+Group.predef.q.w=1.00000000000000000000
+Group.predef.origin.v=00010001
+Group.predef.swapUV=0
+Group.predef.negateU=0
+Group.predef.negateV=0
+Group.visible=1
+Group.suppress=0
+Group.relaxConstraints=0
+Group.allowRedundant=0
+Group.allDimsReference=0
+Group.remap={
+}
+AddGroup
+
+Group.h.v=00000003
+Group.type=5100
+Group.order=2
+Group.name=extrude
+Group.opA.v=00000002
+Group.color=00646464
+Group.subtype=7000
+Group.skipFirst=0
+Group.predef.entityB.v=80020000
+Group.predef.swapUV=0
+Group.predef.negateU=0
+Group.predef.negateV=0
+Group.visible=1
+Group.suppress=0
+Group.relaxConstraints=0
+Group.allowRedundant=0
+Group.allDimsReference=0
+Group.scale=1.00000000000000000000
+Group.remap={
+    1 00040000 1002
+    2 00040001 1002
+    3 00040002 1002
+    4 00040000 1001
+    5 00040001 1001
+    6 00040002 1001
+    7 00040000 1004
+    8 00040001 1003
+    9 00040002 1003
+    10 00050000 1002
+    11 00050001 1002
+    12 00050002 1002
+    13 00050000 1001
+    14 00050001 1001
+    15 00050002 1001
+    16 00050000 1004
+    17 00050001 1003
+    18 00050002 1003
+    19 00060000 1002
+    20 00060001 1002
+    21 00060002 1002
+    22 00060000 1001
+    23 00060001 1001
+    24 00060002 1001
+    25 00060000 1004
+    26 00060001 1003
+    27 00060002 1003
+    28 000e0000 1002
+    29 000e0001 1002
+    30 000e0002 1002
+    31 000e0000 1001
+    32 000e0001 1001
+    33 000e0002 1001
+    34 000e0000 1004
+    35 000e0001 1003
+    36 000e0002 1003
+    37 00130000 1002
+    38 00130001 1002
+    39 00130002 1002
+    40 00130000 1001
+    41 00130001 1001
+    42 00130002 1001
+    43 00130000 1004
+    44 00130001 1003
+    45 00130002 1003
+    46 00190000 1002
+    47 00190001 1002
+    48 00190002 1002
+    49 00190000 1001
+    50 00190001 1001
+    51 00190002 1001
+    52 00190000 1004
+    53 00190001 1003
+    54 00190002 1003
+    55 001a0000 1002
+    56 001a0001 1002
+    57 001a0002 1002
+    58 001a0003 1002
+    59 001a0020 1002
+    60 001a0000 1001
+    61 001a0001 1001
+    62 001a0002 1001
+    63 001a0003 1001
+    64 001a0020 1001
+    65 001a0001 1003
+    66 001a0002 1003
+    67 001a0003 1003
+    68 001b0000 1002
+    69 001b0001 1002
+    70 001b0002 1002
+    71 001b0000 1001
+    72 001b0001 1001
+    73 001b0002 1001
+    74 001b0000 1004
+    75 001b0001 1003
+    76 001b0002 1003
+    77 80020000 1002
+    78 80020000 1001
+    79 80020001 1002
+    80 80020002 1002
+    81 80020001 1001
+    82 80020002 1001
+    83 80020002 1003
+    84 00000000 1001
+    85 00000000 1002
+}
+AddGroup
+
+Param.h.v.=00010010
+AddParam
+
+Param.h.v.=00010011
+AddParam
+
+Param.h.v.=00010012
+AddParam
+
+Param.h.v.=00010020
+Param.val=1.00000000000000000000
+AddParam
+
+Param.h.v.=00010021
+AddParam
+
+Param.h.v.=00010022
+AddParam
+
+Param.h.v.=00010023
+AddParam
+
+Param.h.v.=00020010
+AddParam
+
+Param.h.v.=00020011
+AddParam
+
+Param.h.v.=00020012
+AddParam
+
+Param.h.v.=00020020
+Param.val=0.50000000000000000000
+AddParam
+
+Param.h.v.=00020021
+Param.val=0.50000000000000000000
+AddParam
+
+Param.h.v.=00020022
+Param.val=0.50000000000000000000
+AddParam
+
+Param.h.v.=00020023
+Param.val=0.50000000000000000000
+AddParam
+
+Param.h.v.=00030010
+AddParam
+
+Param.h.v.=00030011
+AddParam
+
+Param.h.v.=00030012
+AddParam
+
+Param.h.v.=00030020
+Param.val=0.50000000000000000000
+AddParam
+
+Param.h.v.=00030021
+Param.val=-0.50000000000000000000
+AddParam
+
+Param.h.v.=00030022
+Param.val=-0.50000000000000000000
+AddParam
+
+Param.h.v.=00030023
+Param.val=-0.50000000000000000000
+AddParam
+
+Param.h.v.=00040010
+Param.val=55.48981323242185226263
+AddParam
+
+Param.h.v.=00040011
+Param.val=-34.53105561596493799925
+AddParam
+
+Param.h.v.=00040013
+Param.val=55.48981323242185226263
+AddParam
+
+Param.h.v.=00040014
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=00050010
+Param.val=-54.51018676757814063194
+AddParam
+
+Param.h.v.=00050011
+Param.val=-34.53105561596493799925
+AddParam
+
+Param.h.v.=00050013
+Param.val=55.48981323242185226263
+AddParam
+
+Param.h.v.=00050014
+Param.val=-34.53105561596493799925
+AddParam
+
+Param.h.v.=00060010
+Param.val=-54.51018676757814063194
+AddParam
+
+Param.h.v.=00060011
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=00060013
+Param.val=-54.51018676757814063194
+AddParam
+
+Param.h.v.=00060014
+Param.val=-34.53105561596493799925
+AddParam
+
+Param.h.v.=000e0010
+Param.val=-16.90301513671875000000
+AddParam
+
+Param.h.v.=000e0011
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=000e0013
+Param.val=-54.51018676757814063194
+AddParam
+
+Param.h.v.=000e0014
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=00130010
+Param.val=55.48981323242185226263
+AddParam
+
+Param.h.v.=00130011
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=00130013
+Param.val=-3.35024414062500097700
+AddParam
+
+Param.h.v.=00130014
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=00190010
+Param.val=-3.35024414062499875655
+AddParam
+
+Param.h.v.=00190011
+Param.val=29.81234415805332105265
+AddParam
+
+Param.h.v.=00190013
+Param.val=-3.35024414062500097700
+AddParam
+
+Param.h.v.=00190014
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=001a0010
+Param.val=-0.00000000000000158286
+AddParam
+
+Param.h.v.=001a0011
+Param.val=-0.00000000000000058718
+AddParam
+
+Param.h.v.=001a0013
+Param.val=-16.90301513671875000000
+AddParam
+
+Param.h.v.=001a0014
+Param.val=24.78483567199639381329
+AddParam
+
+Param.h.v.=001a0016
+Param.val=-3.35024414062499875655
+AddParam
+
+Param.h.v.=001a0017
+Param.val=29.81234415805332105265
+AddParam
+
+Param.h.v.=001b0010
+Param.val=-16.90301513671875000000
+AddParam
+
+Param.h.v.=001b0011
+Param.val=35.46894438403505489532
+AddParam
+
+Param.h.v.=001b0013
+Param.val=-16.90301513671875000000
+AddParam
+
+Param.h.v.=001b0014
+Param.val=24.78483567199639381329
+AddParam
+
+Param.h.v.=80030000
+AddParam
+
+Param.h.v.=80030001
+AddParam
+
+Param.h.v.=80030002
+Param.val=40.00000000000000000000
+AddParam
+
+Request.h.v=00000001
+Request.type=100
+Request.group.v=00000001
+Request.construction=0
+AddRequest
+
+Request.h.v=00000002
+Request.type=100
+Request.group.v=00000001
+Request.construction=0
+AddRequest
+
+Request.h.v=00000003
+Request.type=100
+Request.group.v=00000001
+Request.construction=0
+AddRequest
+
+Request.h.v=00000004
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=00000005
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=00000006
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=0000000e
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=00000013
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=00000019
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=0000001a
+Request.type=500
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Request.h.v=0000001b
+Request.type=200
+Request.workplane.v=80020000
+Request.group.v=00000002
+Request.construction=0
+AddRequest
+
+Entity.h.v=00010000
+Entity.type=10000
+Entity.construction=0
+Entity.point[0].v=00010001
+Entity.normal.v=00010020
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00010001
+Entity.type=2000
+Entity.construction=1
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00010020
+Entity.type=3000
+Entity.construction=0
+Entity.point[0].v=00010001
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00020000
+Entity.type=10000
+Entity.construction=0
+Entity.point[0].v=00020001
+Entity.normal.v=00020020
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00020001
+Entity.type=2000
+Entity.construction=1
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00020020
+Entity.type=3000
+Entity.construction=0
+Entity.point[0].v=00020001
+Entity.actNormal.w=0.50000000000000000000
+Entity.actNormal.vx=0.50000000000000000000
+Entity.actNormal.vy=0.50000000000000000000
+Entity.actNormal.vz=0.50000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00030000
+Entity.type=10000
+Entity.construction=0
+Entity.point[0].v=00030001
+Entity.normal.v=00030020
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00030001
+Entity.type=2000
+Entity.construction=1
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00030020
+Entity.type=3000
+Entity.construction=0
+Entity.point[0].v=00030001
+Entity.actNormal.w=0.50000000000000000000
+Entity.actNormal.vx=-0.50000000000000000000
+Entity.actNormal.vy=-0.50000000000000000000
+Entity.actNormal.vz=-0.50000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00040000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=00040001
+Entity.point[1].v=00040002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00040001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00040002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00050000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=00050001
+Entity.point[1].v=00050002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00050001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00050002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00060000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=00060001
+Entity.point[1].v=00060002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00060001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00060002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=000e0000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=000e0001
+Entity.point[1].v=000e0002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=000e0001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=000e0002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00130000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=00130001
+Entity.point[1].v=00130002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00130001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00130002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00190000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=00190001
+Entity.point[1].v=00190002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00190001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=00190002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001a0000
+Entity.type=14000
+Entity.construction=0
+Entity.point[0].v=001a0001
+Entity.point[1].v=001a0002
+Entity.point[2].v=001a0003
+Entity.normal.v=001a0020
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001a0001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-0.00000000000000158286
+Entity.actPoint.y=-0.00000000000000058718
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001a0002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001a0003
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001a0020
+Entity.type=3001
+Entity.construction=0
+Entity.point[0].v=001a0001
+Entity.workplane.v=80020000
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001b0000
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=001b0001
+Entity.point[1].v=001b0002
+Entity.workplane.v=80020000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001b0001
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=001b0002
+Entity.type=2001
+Entity.construction=0
+Entity.workplane.v=80020000
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80020000
+Entity.type=10000
+Entity.construction=0
+Entity.point[0].v=80020002
+Entity.normal.v=80020001
+Entity.actVisible=0
+AddEntity
+
+Entity.h.v=80020001
+Entity.type=3010
+Entity.construction=0
+Entity.point[0].v=80020002
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80020002
+Entity.type=2012
+Entity.construction=1
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030001
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030002
+Entity.point[1].v=80030003
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030002
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030003
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030004
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030005
+Entity.point[1].v=80030006
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030005
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030006
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030007
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actNormal.vx=-1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030008
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030005
+Entity.point[1].v=80030002
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030009
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030006
+Entity.point[1].v=80030003
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000a
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003000b
+Entity.point[1].v=8003000c
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000b
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000c
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000d
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003000e
+Entity.point[1].v=8003000f
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000e
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003000f
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030010
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actNormal.vy=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030011
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003000e
+Entity.point[1].v=8003000b
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030012
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003000f
+Entity.point[1].v=8003000c
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030013
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030014
+Entity.point[1].v=80030015
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030014
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030015
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030016
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030017
+Entity.point[1].v=80030018
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030017
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030018
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=-34.53105561596493799925
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030019
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actNormal.vx=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001a
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030017
+Entity.point[1].v=80030014
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001b
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030018
+Entity.point[1].v=80030015
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001c
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003001d
+Entity.point[1].v=8003001e
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001d
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001e
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003001f
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030020
+Entity.point[1].v=80030021
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030020
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030021
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-54.51018676757814063194
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030022
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actNormal.vy=-1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030023
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030020
+Entity.point[1].v=8003001d
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030024
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030021
+Entity.point[1].v=8003001e
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030025
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030026
+Entity.point[1].v=80030027
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030026
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030027
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030028
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030029
+Entity.point[1].v=8003002a
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030029
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002a
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002b
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=55.48981323242185226263
+Entity.actPoint.y=35.46894438403505489532
+Entity.actNormal.vy=-1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002c
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030029
+Entity.point[1].v=80030026
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002d
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003002a
+Entity.point[1].v=80030027
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002e
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003002f
+Entity.point[1].v=80030030
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003002f
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030030
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030031
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030032
+Entity.point[1].v=80030033
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030032
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030033
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062500097700
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030034
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actNormal.vx=-1.00000000000000000000
+Entity.actNormal.vy=-0.00000000000000039254
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030035
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030032
+Entity.point[1].v=8003002f
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030036
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030033
+Entity.point[1].v=80030030
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030037
+Entity.type=14000
+Entity.construction=0
+Entity.point[0].v=80030038
+Entity.point[1].v=80030039
+Entity.point[2].v=8003003a
+Entity.normal.v=8003003b
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030038
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-0.00000000000000158286
+Entity.actPoint.y=-0.00000000000000058718
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030039
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003a
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003b
+Entity.type=3010
+Entity.construction=0
+Entity.point[0].v=80030038
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003c
+Entity.type=14000
+Entity.construction=0
+Entity.point[0].v=8003003d
+Entity.point[1].v=8003003e
+Entity.point[2].v=8003003f
+Entity.normal.v=80030040
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003d
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-0.00000000000000158286
+Entity.actPoint.y=-0.00000000000000058718
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003e
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003003f
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-3.35024414062499875655
+Entity.actPoint.y=29.81234415805332105265
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030040
+Entity.type=3010
+Entity.construction=0
+Entity.point[0].v=8003003d
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030041
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003003d
+Entity.point[1].v=80030038
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030042
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003003e
+Entity.point[1].v=80030039
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030043
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=8003003f
+Entity.point[1].v=8003003a
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030044
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030045
+Entity.point[1].v=80030046
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030045
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030046
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030047
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030048
+Entity.point[1].v=80030049
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030048
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030049
+Entity.type=2010
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=24.78483567199639381329
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003004a
+Entity.type=5001
+Entity.construction=0
+Entity.actPoint.x=-16.90301513671875000000
+Entity.actPoint.y=35.46894438403505489532
+Entity.actNormal.vx=0.99999999999999988898
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003004b
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030048
+Entity.point[1].v=80030045
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003004c
+Entity.type=11000
+Entity.construction=0
+Entity.point[0].v=80030049
+Entity.point[1].v=80030046
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=8003004f
+Entity.type=3010
+Entity.construction=0
+Entity.point[0].v=80030050
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030050
+Entity.type=2010
+Entity.construction=1
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030051
+Entity.type=3010
+Entity.construction=0
+Entity.point[0].v=80030052
+Entity.actNormal.w=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030052
+Entity.type=2010
+Entity.construction=1
+Entity.actPoint.z=80.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030053
+Entity.type=11000
+Entity.construction=1
+Entity.point[0].v=80030052
+Entity.point[1].v=80030050
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030054
+Entity.type=5000
+Entity.construction=0
+Entity.point[0].v=80030052
+Entity.actPoint.z=80.00000000000000000000
+Entity.actNormal.vz=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Entity.h.v=80030055
+Entity.type=5000
+Entity.construction=0
+Entity.point[0].v=80030050
+Entity.actNormal.vz=1.00000000000000000000
+Entity.actVisible=1
+AddEntity
+
+Constraint.h.v=00000001
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00040001
+Constraint.ptB.v=00050002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000002
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00050001
+Constraint.ptB.v=00060002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000003
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00060001
+Constraint.ptB.v=000e0002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000004
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00130001
+Constraint.ptB.v=00040002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000005
+Constraint.type=81
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.entityA.v=00040000
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000006
+Constraint.type=80
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.entityA.v=00050000
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000007
+Constraint.type=81
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.entityA.v=00060000
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=00000009
+Constraint.type=30
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.valA=110.00000000000000000000
+Constraint.ptA.v=00130001
+Constraint.ptB.v=000e0002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+Constraint.disp.offset.y=10.00000000000000000000
+AddConstraint
+
+Constraint.h.v=0000000a
+Constraint.type=30
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.valA=70.00000000000000000000
+Constraint.ptA.v=00060001
+Constraint.ptB.v=00060002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+Constraint.disp.offset.x=-10.00000000000000000000
+AddConstraint
+
+Constraint.h.v=0000001a
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00190002
+Constraint.ptB.v=00130002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=0000001b
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=00190001
+Constraint.ptB.v=001a0003
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=0000001d
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=001a0002
+Constraint.ptB.v=001b0002
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=0000001e
+Constraint.type=81
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.entityA.v=001b0000
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Constraint.h.v=0000001f
+Constraint.type=20
+Constraint.group.v=00000002
+Constraint.workplane.v=80020000
+Constraint.ptA.v=000e0001
+Constraint.ptB.v=001b0001
+Constraint.other=0
+Constraint.other2=0
+Constraint.reference=0
+AddConstraint
+
+Surface 00000001 00646464 80030054 1 1
+SCtrl 0 0 -54.51018676757814773737 35.46894438403506200075 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 55.48981323242185226263 35.46894438403506200075 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -54.51018676757814773737 -37.36306741781698548266 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 55.48981323242185226263 -37.36306741781698548266 80.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000000e 0 55.48981323242185226263 35.46894438403506200075 80.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+TrimBy 0000001d 0 -54.51018676757814063194 -34.53105561596493089382 79.99999999999998578915  -54.51018676757814773737 35.46894438403506200075 80.00000000000000000000
+TrimBy 00000008 0 -54.51018676757814773737 35.46894438403506200075 80.00000000000000000000  -16.90301513671874644729 35.46894438403505489532 79.99999999999998578915
+TrimBy 00000002 0 -16.90301513671874644729 35.46894438403505489532 79.99999999999998578915  -16.90301513671874644729 24.78483567199639381329 79.99999999999998578915
+TrimBy 0000001b 0 -16.90301513671875000000 24.78483567199638670786 79.99999999999998578915  -26.65295032292450372324 -13.77026648557416166341 80.00000000000001421085
+TrimBy 00000016 0 -26.65295032292450372324 -13.77026648557416166341 80.00000000000001421085  10.43396320834853874260 -28.12707613256019101300 80.00000000000000000000
+TrimBy 0000001c 0 10.43396320834853874260 -28.12707613256019101300 80.00000000000000000000  29.18542230053724395589 6.94342315715465829840 80.00000000000001421085
+TrimBy 00000007 0 29.18542230053724395589 6.94342315715465829840 80.00000000000001421085  -3.35024414062497832845 29.81234415805332460536 79.99999999999998578915
+TrimBy 00000017 0 -3.35024414062500364153 29.81234415805332105265 80.00000000000001421085  -3.35024414062499698019 35.46894438403506200075 80.00000000000000000000
+TrimBy 00000011 0 -3.35024414062499698019 35.46894438403506200075 80.00000000000000000000  55.48981323242185226263 35.46894438403506200075 80.00000000000000000000
+TrimBy 00000010 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000  -54.51018676757814063194 -34.53105561596493089382 79.99999999999998578915
+AddSurface
+Surface 00000002 00646464 80030055 1 1
+SCtrl 0 0 55.48981323242185226263 35.46894438403506200075 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -54.51018676757814773737 35.46894438403506200075 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 55.48981323242185226263 -37.36306741781698548266 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -54.51018676757814773737 -37.36306741781698548266 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000003 1 -26.65295032292448951239 -13.77026648557415811069 0.00000000000000000000  -16.90301513671875000000 24.78483567199638670786 0.00000000000000000000
+TrimBy 00000018 1 -54.51018676757814773737 -34.53105561596493799925 0.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+TrimBy 0000001f 1 -54.51018676757814773737 35.46894438403506200075 0.00000000000000000000  -54.51018676757814773737 -34.53105561596493799925 0.00000000000000000000
+TrimBy 0000000b 1 -16.90301513671874644729 35.46894438403505489532 0.00000000000000000000  -54.51018676757814773737 35.46894438403506200075 0.00000000000000000000
+TrimBy 0000000a 1 -16.90301513671874644729 24.78483567199639381329 0.00000000000000000000  -16.90301513671874644729 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000012 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000  55.48981323242185226263 35.46894438403506200075 0.00000000000000000000
+TrimBy 00000013 1 55.48981323242185226263 35.46894438403506200075 0.00000000000000000000  -3.35024414062499653610 35.46894438403506200075 0.00000000000000000000
+TrimBy 00000006 1 -3.35024414062499653610 35.46894438403506200075 0.00000000000000000000  -3.35024414062500364153 29.81234415805332105265 0.00000000000000000000
+TrimBy 0000000c 1 -3.35024414062497521982 29.81234415805332460536 0.00000000000000000000  29.18542230053725106131 6.94342315715465741022 0.00000000000000000000
+TrimBy 00000020 1 29.18542230053725106131 6.94342315715465741022 0.00000000000000000000  10.43396320834854051895 -28.12707613256019101300 0.00000000000000000000
+TrimBy 0000001e 1 10.43396320834854051895 -28.12707613256019101300 0.00000000000000000000  -26.65295032292448951239 -13.77026648557415811069 0.00000000000000000000
+AddSurface
+Surface 00000003 00646464 80030010 1 1
+SCtrl 0 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000018 0 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000  -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000
+TrimBy 00000010 1 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+TrimBy 00000015 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+TrimBy 0000001a 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000  -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000
+AddSurface
+Surface 00000004 00646464 80030019 1 1
+SCtrl 0 0 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000001f 0 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000  -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000
+TrimBy 0000001d 1 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000  -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000
+TrimBy 0000001a 0 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000  -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000
+TrimBy 00000001 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000  -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000
+AddSurface
+Surface 00000005 00646464 80030022 1 1
+SCtrl 0 0 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000000b 0 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000  -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000008 1 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000  -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000
+TrimBy 00000001 0 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000  -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000
+TrimBy 0000000d 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000  -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000
+AddSurface
+Surface 00000006 00646464 8003004a 1 1
+SCtrl 0 0 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000000a 0 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000  -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000
+TrimBy 00000002 1 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000  -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000
+TrimBy 0000000d 0 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000  -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000019 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000  -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000
+AddSurface
+Surface 00000007 00646464 00000000 2 1
+SCtrl 0 0 -16.90301513671875355271 24.78483567199639026057 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -16.90301513671875355271 24.78483567199639026057 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -38.84218836381237593969 9.82253444666864616863 80.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 1 1 -38.84218836381237593969 9.82253444666864616863 0.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 2 0 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 2 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000003 0 -16.90301513671875355271 24.78483567199639026057 0.00000000000000000000  -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000
+TrimBy 0000001b 1 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000  -16.90301513671875355271 24.78483567199639026057 80.00000000000000000000
+TrimBy 00000019 0 -16.90301513671875355271 24.78483567199639026057 80.00000000000000000000  -16.90301513671875355271 24.78483567199639026057 0.00000000000000000000
+TrimBy 00000005 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000  -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000
+AddSurface
+Surface 00000008 00646464 00000000 2 1
+SCtrl 0 0 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -14.46371228203661729594 -37.36306741781698548266 80.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 1 1 -14.46371228203661729594 -37.36306741781698548266 0.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 2 0 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 2 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000001e 0 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000  10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000
+TrimBy 00000016 1 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000  -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000
+TrimBy 00000005 0 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000  -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000
+TrimBy 00000009 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000  10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000
+AddSurface
+Surface 00000009 00646464 00000000 2 1
+SCtrl 0 0 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 35.33163869873371965014 -18.89108484730339654334 80.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 1 1 35.33163869873371965014 -18.89108484730339654334 0.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 2 0 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 2 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000020 0 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000  29.18542230053724395589 6.94342315715465385750 0.00000000000000000000
+TrimBy 0000001c 1 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000  10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000
+TrimBy 00000009 0 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000  10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000
+TrimBy 00000021 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000  29.18542230053724395589 6.94342315715465385750 80.00000000000000000000
+AddSurface
+Surface 0000000a 00646464 00000000 2 1
+SCtrl 0 0 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 23.03920590234076826164 32.77793116161267761299 80.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 1 1 23.03920590234076826164 32.77793116161267761299 0.00000000000000000000 Weight 0.74878473050301452840
+SCtrl 2 0 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 2 1 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 0000000c 0 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000  -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000
+TrimBy 00000007 1 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000  29.18542230053724395589 6.94342315715465385750 80.00000000000000000000
+TrimBy 00000021 0 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000  29.18542230053724395589 6.94342315715465385750 0.00000000000000000000
+TrimBy 00000014 1 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000  -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000
+AddSurface
+Surface 0000000b 00646464 80030034 1 1
+SCtrl 0 0 -3.35024414062499875655 29.81234415805332105265 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -3.35024414062499875655 29.81234415805332105265 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000006 0 -3.35024414062499875655 29.81234415805332105265 0.00000000000000000000  -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000017 1 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000  -3.35024414062499875655 29.81234415805332105265 80.00000000000000000000
+TrimBy 00000014 0 -3.35024414062499875655 29.81234415805332105265 80.00000000000000000000  -3.35024414062499875655 29.81234415805332105265 0.00000000000000000000
+TrimBy 0000000f 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000  -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000
+AddSurface
+Surface 0000000c 00646464 8003002b 1 1
+SCtrl 0 0 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000013 0 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000  55.48981323242185226263 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000011 1 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000  -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000
+TrimBy 0000000f 0 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000  -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000004 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000  55.48981323242185226263 35.46894438403505489532 80.00000000000000000000
+AddSurface
+Surface 0000000d 00646464 80030007 1 1
+SCtrl 0 0 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 0 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+SCtrl 1 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+TrimBy 00000012 0 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+TrimBy 0000000e 1 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000  55.48981323242185226263 35.46894438403505489532 80.00000000000000000000
+TrimBy 00000004 0 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000  55.48981323242185226263 35.46894438403505489532 0.00000000000000000000
+TrimBy 00000015 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000  55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+AddSurface
+Curve 00000001 1 1 00000004 00000005
+CCtrl 0 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000002 1 1 00000001 00000006
+CCtrl 0 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000
+AddCurve
+Curve 00000003 1 2 00000002 00000007
+CCtrl 0 -16.90301513671875355271 24.78483567199639026057 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -38.84218836381237593969 9.82253444666864616863 0.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875355271 24.78483567199639026057 0.00000000000000000000
+CurvePt 0 -18.92577255489644727504 23.27692276054411379960 0.00000000000000000000
+CurvePt 0 -20.86674115147913965984 21.55409737653551616177 0.00000000000000000000
+CurvePt 0 -22.69439096869609429064 19.62051524705640659363 0.00000000000000000000
+CurvePt 0 -24.37685921040310077501 17.48624416609219522911 0.00000000000000000000
+CurvePt 0 -25.88331199843666041716 15.16753638504265389031 0.00000000000000000000
+CurvePt 0 -27.18541922178613390315 12.68672462599188932586 0.00000000000000000000
+CurvePt 0 -28.25881971044639229262 10.07169839562793889343 0.00000000000000000000
+CurvePt 0 -29.08443754614457077423 7.35496380850535924623 0.00000000000000000000
+CurvePt 0 -29.64951402926657664239 4.57234270678965604162 0.00000000000000000000
+CurvePt 0 -29.94824559944913033860 1.76141577007930560939 0.00000000000000000000
+CurvePt 0 -29.98196269447350204018 -1.04015046373465436247 0.00000000000000000000
+CurvePt 0 -29.75884023342860373873 -3.79623865968395168835 0.00000000000000000000
+CurvePt 0 -29.29318647125180063995 -6.47373357194119414260 0.00000000000000000000
+CurvePt 0 -28.60440289954659931482 -9.04367927120472892000 0.00000000000000000000
+CurvePt 0 -27.71573612410467291056 -11.48207172504192996598 0.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000
+AddCurve
+Curve 00000004 1 1 0000000c 0000000d
+CCtrl 0 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000005 1 1 00000007 00000008
+CCtrl 0 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000
+AddCurve
+Curve 00000006 1 1 00000002 0000000b
+CCtrl 0 -3.35024414062499875655 29.81234415805332105265 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062499875655 29.81234415805332105265 0.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000007 1 2 00000001 0000000a
+CCtrl 0 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 23.03920590234076826164 32.77793116161267761299 80.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000
+CurvePt 0 28.49879658955238426188 9.37115750306894668142 80.00000000000000000000
+CurvePt 0 27.58222156028472582534 11.79919716757765080217 80.00000000000000000000
+CurvePt 0 26.42832547533159370801 14.19660567072098267261 79.99999999999998578915
+CurvePt 0 25.03514046310908724990 16.53002546859520904832 79.99999999999998578915
+CurvePt 0 23.40684300827213704110 18.76485279414975693157 79.99999999999998578915
+CurvePt 0 21.55418322066287473149 20.86665247925749966385 80.00000000000000000000
+CurvePt 0 19.49451859545070320223 22.80271353877943241173 79.99999999999998578915
+CurvePt 0 17.25140558258769374333 24.54361435129451507464 79.99999999999998578915
+CurvePt 0 14.85375272217918940498 26.06465096770647704716 79.99999999999998578915
+CurvePt 0 12.33459398835033304920 27.34698870337573595179 80.00000000000000000000
+CurvePt 0 9.72958984111678226725 28.37842633980336159993 79.99999999999998578915
+CurvePt 0 7.07539652495818671696 29.15370926682602359392 79.99999999999998578915
+CurvePt 0 4.40805505462693147933 29.67438374482924245967 80.00000000000000000000
+CurvePt 0 1.76153897504658885076 29.94823835285474444845 80.00000000000000000000
+CurvePt 0 -0.83343149770125657394 29.98842096440970905746 80.00000000000000000000
+CurvePt 1 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000
+AddCurve
+Curve 00000008 1 1 00000001 00000005
+CCtrl 0 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000
+AddCurve
+Curve 00000009 1 1 00000008 00000009
+CCtrl 0 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000
+AddCurve
+Curve 0000000a 1 1 00000002 00000006
+CCtrl 0 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000
+CurvePt 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000
+AddCurve
+Curve 0000000b 1 1 00000002 00000005
+CCtrl 0 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 0000000c 1 2 00000002 0000000a
+CCtrl 0 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 23.03920590234076826164 32.77793116161267761299 0.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000
+CurvePt 0 28.49879658955238426188 9.37115750306894668142 0.00000000000000000000
+CurvePt 0 27.58222156028472582534 11.79919716757765080217 0.00000000000000000000
+CurvePt 0 26.42832547533159370801 14.19660567072098267261 0.00000000000000000000
+CurvePt 0 25.03514046310908724990 16.53002546859520904832 0.00000000000000000000
+CurvePt 0 23.40684300827213704110 18.76485279414975693157 0.00000000000000000000
+CurvePt 0 21.55418322066287473149 20.86665247925749966385 0.00000000000000000000
+CurvePt 0 19.49451859545070320223 22.80271353877943241173 0.00000000000000000000
+CurvePt 0 17.25140558258769374333 24.54361435129451507464 0.00000000000000000000
+CurvePt 0 14.85375272217918940498 26.06465096770647704716 0.00000000000000000000
+CurvePt 0 12.33459398835033304920 27.34698870337573595179 0.00000000000000000000
+CurvePt 0 9.72958984111678226725 28.37842633980336159993 0.00000000000000000000
+CurvePt 0 7.07539652495818671696 29.15370926682602359392 0.00000000000000000000
+CurvePt 0 4.40805505462693147933 29.67438374482924245967 0.00000000000000000000
+CurvePt 0 1.76153897504658885076 29.94823835285474444845 0.00000000000000000000
+CurvePt 0 -0.83343149770125657394 29.98842096440970905746 0.00000000000000000000
+CurvePt 1 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000
+AddCurve
+Curve 0000000d 1 1 00000005 00000006
+CCtrl 0 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 -16.90301513671875000000 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 0000000e 1 1 00000001 0000000d
+CCtrl 0 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+AddCurve
+Curve 0000000f 1 1 0000000b 0000000c
+CCtrl 0 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000010 1 1 00000001 00000003
+CCtrl 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000
+AddCurve
+Curve 00000011 1 1 00000001 0000000c
+CCtrl 0 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 80.00000000000000000000
+AddCurve
+Curve 00000012 1 1 00000002 0000000d
+CCtrl 0 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+AddCurve
+Curve 00000013 1 1 00000002 0000000c
+CCtrl 0 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 0.00000000000000000000
+CurvePt 1 55.48981323242185226263 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000014 1 1 0000000a 0000000b
+CCtrl 0 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062498143707 29.81234415805332460536 80.00000000000000000000
+CurvePt 1 -3.35024414062498143707 29.81234415805332460536 0.00000000000000000000
+AddCurve
+Curve 00000015 1 1 0000000d 00000003
+CCtrl 0 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 80.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+AddCurve
+Curve 00000016 1 2 00000001 00000008
+CCtrl 0 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -14.46371228203661729594 -37.36306741781698548266 80.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000
+CurvePt 0 -25.40165860109103945774 -15.96106952286173452649 80.00000000000000000000
+CurvePt 0 -23.92711718675690590885 -18.09676941145049511306 80.00000000000000000000
+CurvePt 0 -22.22962470597920159321 -20.14556490722777581936 79.99999999999998578915
+CurvePt 0 -20.31530776276657235258 -22.07460691618504355915 79.99999999999998578915
+CurvePt 0 -18.19655657519423641588 -23.85131712936967929295 79.99999999999998578915
+CurvePt 0 -15.89210074073469947109 -25.44486459084323470847 80.00000000000000000000
+CurvePt 0 -13.42666723010566087737 -26.82768359534633617614 79.99999999999998578915
+CurvePt 0 -10.83020690317793111035 -27.97689436721605105163 79.99999999999998578915
+CurvePt 0 -8.13672848020632599741 -28.87548527106353901672 79.99999999999998578915
+CurvePt 0 -5.38283057499294770309 -29.51313495718354573683 80.00000000000000000000
+CurvePt 0 -2.60606278669505231349 -29.88659292645803589039 79.99999999999998578915
+CurvePt 0 0.15673241143846236567 -29.99959057972646547796 79.99999999999998578915
+CurvePt 0 2.87094812245156560948 -29.86231164659226422486 80.00000000000000000000
+CurvePt 0 5.50548792335889469740 -29.49050021152163481020 80.00000000000000000000
+CurvePt 0 8.03370405603530635119 -28.90431800164207487569 80.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000
+AddCurve
+Curve 00000017 1 1 00000001 0000000b
+CCtrl 0 -3.35024414062499875655 29.81234415805332105265 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -3.35024414062499875655 29.81234415805332105265 80.00000000000000000000
+CurvePt 1 -3.35024414062500097700 35.46894438403505489532 80.00000000000000000000
+AddCurve
+Curve 00000018 1 1 00000002 00000003
+CCtrl 0 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 55.48981323242185226263 -34.53105561596493799925 0.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000
+AddCurve
+Curve 00000019 1 1 00000006 00000007
+CCtrl 0 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875000000 24.78483567199639381329 80.00000000000000000000
+CurvePt 1 -16.90301513671875000000 24.78483567199639381329 0.00000000000000000000
+AddCurve
+Curve 0000001a 1 1 00000003 00000004
+CCtrl 0 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000
+AddCurve
+Curve 0000001b 1 2 00000001 00000007
+CCtrl 0 -16.90301513671875355271 24.78483567199639026057 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -38.84218836381237593969 9.82253444666864616863 80.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -16.90301513671875355271 24.78483567199639026057 80.00000000000000000000
+CurvePt 0 -18.92577255489644727504 23.27692276054411379960 80.00000000000000000000
+CurvePt 0 -20.86674115147913965984 21.55409737653551616177 80.00000000000000000000
+CurvePt 0 -22.69439096869609429064 19.62051524705640659363 79.99999999999998578915
+CurvePt 0 -24.37685921040310077501 17.48624416609219522911 79.99999999999998578915
+CurvePt 0 -25.88331199843666041716 15.16753638504265389031 79.99999999999998578915
+CurvePt 0 -27.18541922178613390315 12.68672462599188932586 80.00000000000000000000
+CurvePt 0 -28.25881971044639229262 10.07169839562793889343 79.99999999999998578915
+CurvePt 0 -29.08443754614457077423 7.35496380850535924623 79.99999999999998578915
+CurvePt 0 -29.64951402926657664239 4.57234270678965604162 79.99999999999998578915
+CurvePt 0 -29.94824559944913033860 1.76141577007930560939 80.00000000000000000000
+CurvePt 0 -29.98196269447350204018 -1.04015046373465436247 79.99999999999998578915
+CurvePt 0 -29.75884023342860373873 -3.79623865968395168835 79.99999999999998578915
+CurvePt 0 -29.29318647125180063995 -6.47373357194119414260 80.00000000000000000000
+CurvePt 0 -28.60440289954659931482 -9.04367927120472892000 80.00000000000000000000
+CurvePt 0 -27.71573612410467291056 -11.48207172504192996598 80.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 80.00000000000000000000
+AddCurve
+Curve 0000001c 1 2 00000001 00000009
+CCtrl 0 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 35.33163869873371965014 -18.89108484730339654334 80.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 80.00000000000000000000
+CurvePt 0 12.76042700904697824171 -27.15090242601141312662 80.00000000000000000000
+CurvePt 0 15.05928787887851605376 -25.94644192526348547290 80.00000000000000000000
+CurvePt 0 17.29894337926083380808 -24.51013174099918856541 79.99999999999998578915
+CurvePt 0 19.44604369970435442383 -22.84406672265681947920 79.99999999999998578915
+CurvePt 0 21.46674767905584246819 -20.95659190049180509163 79.99999999999998578915
+CurvePt 0 23.32817926534205810185 -18.86255688299104349426 80.00000000000000000000
+CurvePt 0 24.99997569940298092206 -16.58316058624737365790 79.99999999999998578915
+CurvePt 0 26.45579156126120068393 -14.14535587629764989970 79.99999999999998578915
+CurvePt 0 27.67461374889386505060 -11.58083562829309087761 79.99999999999998578915
+CurvePt 0 28.64175569535406395971 -8.92467538276106253647 80.00000000000000000000
+CurvePt 0 29.34943401410361829562 -6.21375273500528102488 79.99999999999998578915
+CurvePt 0 29.79688142947518159076 -3.48509068430147506135 79.99999999999998578915
+CurvePt 0 29.99000660796371420247 -0.77427621318276462770 80.00000000000000000000
+CurvePt 0 29.94066349492956646827 1.88591343475781303418 80.00000000000000000000
+CurvePt 0 29.66563090445663775085 4.46658068779186390174 80.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000
+AddCurve
+Curve 0000001d 1 1 00000001 00000004
+CCtrl 0 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 80.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 80.00000000000000000000
+AddCurve
+Curve 0000001e 1 2 00000002 00000008
+CCtrl 0 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -14.46371228203661729594 -37.36306741781698548266 0.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -26.65295032292449661782 -13.77026648557416521612 0.00000000000000000000
+CurvePt 0 -25.40165860109103945774 -15.96106952286173452649 0.00000000000000000000
+CurvePt 0 -23.92711718675690590885 -18.09676941145049511306 0.00000000000000000000
+CurvePt 0 -22.22962470597920159321 -20.14556490722777581936 0.00000000000000000000
+CurvePt 0 -20.31530776276657235258 -22.07460691618504355915 0.00000000000000000000
+CurvePt 0 -18.19655657519423641588 -23.85131712936967929295 0.00000000000000000000
+CurvePt 0 -15.89210074073469947109 -25.44486459084323470847 0.00000000000000000000
+CurvePt 0 -13.42666723010566087737 -26.82768359534633617614 0.00000000000000000000
+CurvePt 0 -10.83020690317793111035 -27.97689436721605105163 0.00000000000000000000
+CurvePt 0 -8.13672848020632599741 -28.87548527106353901672 0.00000000000000000000
+CurvePt 0 -5.38283057499294770309 -29.51313495718354573683 0.00000000000000000000
+CurvePt 0 -2.60606278669505231349 -29.88659292645803589039 0.00000000000000000000
+CurvePt 0 0.15673241143846236567 -29.99959057972646547796 0.00000000000000000000
+CurvePt 0 2.87094812245156560948 -29.86231164659226422486 0.00000000000000000000
+CurvePt 0 5.50548792335889469740 -29.49050021152163481020 0.00000000000000000000
+CurvePt 0 8.03370405603530635119 -28.90431800164207487569 0.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000
+AddCurve
+Curve 0000001f 1 1 00000002 00000004
+CCtrl 0 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 -54.51018676757814063194 -34.53105561596493799925 0.00000000000000000000
+CurvePt 1 -54.51018676757814063194 35.46894438403505489532 0.00000000000000000000
+AddCurve
+Curve 00000020 1 2 00000002 00000009
+CCtrl 0 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 35.33163869873371965014 -18.89108484730339654334 0.00000000000000000000 Weight 0.74878473050301452840
+CCtrl 2 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 10.43396320834854584803 -28.12707613256019101300 0.00000000000000000000
+CurvePt 0 12.76042700904697824171 -27.15090242601141312662 0.00000000000000000000
+CurvePt 0 15.05928787887851605376 -25.94644192526348547290 0.00000000000000000000
+CurvePt 0 17.29894337926083380808 -24.51013174099918856541 0.00000000000000000000
+CurvePt 0 19.44604369970435442383 -22.84406672265681947920 0.00000000000000000000
+CurvePt 0 21.46674767905584246819 -20.95659190049180509163 0.00000000000000000000
+CurvePt 0 23.32817926534205810185 -18.86255688299104349426 0.00000000000000000000
+CurvePt 0 24.99997569940298092206 -16.58316058624737365790 0.00000000000000000000
+CurvePt 0 26.45579156126120068393 -14.14535587629764989970 0.00000000000000000000
+CurvePt 0 27.67461374889386505060 -11.58083562829309087761 0.00000000000000000000
+CurvePt 0 28.64175569535406395971 -8.92467538276106253647 0.00000000000000000000
+CurvePt 0 29.34943401410361829562 -6.21375273500528102488 0.00000000000000000000
+CurvePt 0 29.79688142947518159076 -3.48509068430147506135 0.00000000000000000000
+CurvePt 0 29.99000660796371420247 -0.77427621318276462770 0.00000000000000000000
+CurvePt 0 29.94066349492956646827 1.88591343475781303418 0.00000000000000000000
+CurvePt 0 29.66563090445663775085 4.46658068779186390174 0.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000
+AddCurve
+Curve 00000021 1 1 00000009 0000000a
+CCtrl 0 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000 Weight 1.00000000000000000000
+CCtrl 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000 Weight 1.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 80.00000000000000000000
+CurvePt 1 29.18542230053724395589 6.94342315715465385750 0.00000000000000000000
+AddCurve
